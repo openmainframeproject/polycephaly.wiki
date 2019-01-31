@@ -40,6 +40,6 @@ List of required software to run zJenkins:
 ::: DBB, Tools and Groovy are added to PATH, LIBPATH and CLASSPATH
 ::: PERL and GIT environment variables are also in the sample /etc/profile
 
-[[Category:Require Software Tools]]
+[[Home:Require Software Tools]]
 
                                    
