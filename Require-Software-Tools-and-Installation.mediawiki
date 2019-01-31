@@ -5,14 +5,28 @@ List of required software to run zJenkins:
 ::: Follow Rocket's installation guide to install the software
 
 :: In the example, this software has been installed into /usr/lpp/tools/bin
-:::  Sample JCL is called zfsdefine.jcl
-:::  Two zFS files were created 
-:::: One for the DBB and one for ported Tools
-::::  
+:::  Sample JCL is called zfsdefine.jcl and zfsDBB.jcl
+:::  Two zFS files were created, one for the DBB and one for ported Tools
+:::: Mount OMVS.USR.LPP.IBM.DBB to /usr/lpp/IBM/dbb
+:::: Mount OMVS.USR.LPP.TOOLS to /usr/lpp/tools 
+::::: Create directories 
+:::::: /usr/lpp/tools/bin = bin for Tools
+:::::: /usr/lpp/tools/CICS = CICS Scripts 
+:::::: /usr/lpp/tools/jenkins = Jenkins workspace
+:::::: /usr/lpp/tools/lib = lib for Tools
+:::::: /usr/lpp/tools/libexec = libexec for Tools
+:::::: /usr/lpp/tools/man = man for Tools
+:::::: /usr/lpp/tools/share = share for Tools
+::::: Other directories use in the sample 
+:::::: /usr/lpp/tools/appDev = Development first level deployment
+:::::: /usr/lpp/tools/zos = Deployment directory for zJenkins code,  conf and lib
+:::::: /usr/lpp/tools/zos/conf = zJenkins configuration files
+:::::: /usr/lpp/tools/zos/lib = zJenkins jar files
 
 : '''IBM's Dependency Based Build Software''' 
 :: https://developer.ibm.com/mainframe/products/ibm-dependency-based-build/
 :: Yes, DBB requires a purchase to run, but you can get the DBB host side classes
+::: Follow Rocket's installation guide to install the software
 # IBM offer a free trial of Z Open Development
 # Purchase a single licensed copy of Z Open Development
 ::: DBB APIs are the core interface between Jenkins/Groovy and z/OS
