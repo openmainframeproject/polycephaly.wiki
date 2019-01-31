@@ -1,9 +1,9 @@
 List of required software to run zJenkins:
-: Rocket's port of Git
+: '''Rocket's port of Git''
 :: https://www.rocketsoftware.com/zos-open-source/tools
 ::: Git for z/OS requires the latest Rocket z/OS port of:
 :::: bash, perl and unzip
 
 :: In my example, this software has been installed into /usr/lpp/tools/bin
-:: 
+:::  Sample JCL is called zfsdefine.jcl
                                    
