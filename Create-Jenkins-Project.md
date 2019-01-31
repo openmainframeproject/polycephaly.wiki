@@ -15,5 +15,5 @@
 ##### Select "Groovy Script file"
 ##### enter "build/build.groovy" 
 ##### In the Advanced section
-###### Add the classpath "'DBB Home'/lib/*:'zJenkins Home'/lib/*
-###### Add Java Opts "-Djava.library.path='DBB Home'/lib/*:'zJenkins Home'/lib/*
+###### Add the classpath "'DBB Home'/lib/*:'zJenkins Home'/lib/*" without the quotes
+###### Add Java Opts "-Djava.library.path='DBB Home'/lib/*:'zJenkins Home'/lib/*" without the quotes
