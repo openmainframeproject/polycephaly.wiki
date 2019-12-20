@@ -73,7 +73,7 @@
 ###### SSH_CLIENT="'client IP address' 49150 22"
 ###### SSH_CONNECTION="'Jenkins Server IP address' 49150 'zOS Host IP Address' 22"
 ###### TZ="EST5EDT"
-###### USER="JE\$2YC"
+###### USER="UserID of SSH connection"
 ###### [01/31/19 12:13:39] [SSH] Starting sftp client.
 ###### [01/31/19 12:13:40] [SSH] Copying latest remoting.jar...
 ###### [01/31/19 12:13:40] [SSH] Copied 789,285 bytes.
